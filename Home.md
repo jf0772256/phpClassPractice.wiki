@@ -1,1 +1,1 @@
-Welcome to the phpClassPractice wiki!
+Click the links to the right to view more :)
