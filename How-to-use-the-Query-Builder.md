@@ -20,7 +20,7 @@ the dml statements at the start of this document had not been fully implemented,
 `$qb->setDBPrefix("test_");`
 
 Now that you have got the connection set up, you can now start the query building process. Just a few notes before we begin. As mentioned in the readme, mysql server variants must be used with this class, other servers will not connect.
-The other thing, to encapsulate a string, you will need to self-escape the string quotes. `"\"$string\""` will print out "stringValue" in the query string. I will be adding a swapper to swap "" for '' for the database string specification.
+The other thing, to encapsulate a string, you will need to self-escape the string quotes. `"\"$string\""` will print out `"stringValue"` in the query string. I will be adding a swapper to swap "" for '' for the database string specification.
 
 **Other useful functions:**
  *   `get_db_version()` : returns a string that uppercase 5 chars of the version name.
